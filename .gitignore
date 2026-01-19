@@ -1,0 +1,103 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+backend.log
+dashboard.log
+build*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+nul
+*.fixed
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# TypeScript
+*.d.ts.map
+*.js.map
+*.d.ts
+# Keep type definition files in src
+!src/**/*.d.ts
+!apps/**/src/**/*.d.ts
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Compiled JavaScript (keep source TypeScript)
+# Uncomment if you want to ignore compiled JS
+# *.js
+# !*.config.js
+# !scripts/*.js
+
+# Documentation artifacts
+*.pdf
+*.docx
+# Keep important docs
+!docs/**/*.pdf
+!docs/**/*.docx
+
+# AI Agent outputs (keep for reference)
+# _bmad-output/
+# Uncomment above if you want to ignore AI outputs
+
+# Excalidraw backup files
+*.excalidraw.bak
+*.excalidraw~
+
+# Redis dump
+dump.rdb
+
+# Supabase
+.supabase/
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Misc
+.cache/
+.parcel-cache/
+.vercel/
+.turbo/

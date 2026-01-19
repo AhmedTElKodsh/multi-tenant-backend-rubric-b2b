@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notification Center</title>
+</head>
+<body>
+    <h1>Notification Center</h1>
+    <div id="notifications"></div>
+
+    <script>
+        const ws = new WebSocket('ws://localhost:3000');
+
+        ws.onopen = () => {
+            console.log('Connected to notification service');
+            // Assume userId is set, e.g., from auth
+            ws.userId = 'user123'; // Mock
+        };
+
+        ws.onmessage = (event) => {
+            const data = JSON.parse(event.data);
+            if (data.type === 'notification') {
+                const div = document.createElement('div');
+                div.textContent = data.message;
+                document.getElementById('notifications').appendChild(div);
+            }
+        };
+
+        ws.onclose = () => console.log('Disconnected');
+    </script>
+</body>
+</html>

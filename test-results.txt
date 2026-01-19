@@ -1,0 +1,23 @@
+=== Testing Dashboard ===
+
+[TEST 1] Login Page Loading...
+Status: 200
+
+[TEST 2] Root Redirect...
+Status: 307
+Redirect: /login
+
+[TEST 3] Mock Data Hooks...
+
+=== Dashboard Test Complete ===
+=== Testing Dashboard with Mock Data ===
+
+[TEST 1] Login Page...
+
+[TEST 2] Root Redirect...
+
+[TEST 3] Environment Variables...
+
+[TEST 4] Mock Data in API Client...
+
+=== Mock Dashboard Tests Complete ===
